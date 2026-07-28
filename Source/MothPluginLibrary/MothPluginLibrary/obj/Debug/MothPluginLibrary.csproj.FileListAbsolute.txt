@@ -1,0 +1,8 @@
+C:\Users\teste\Programming\vs472repos\MothPluginLibrary\MothPluginLibrary\bin\Debug\MothPluginLibrary.dll
+C:\Users\teste\Programming\vs472repos\MothPluginLibrary\MothPluginLibrary\bin\Debug\MothPluginLibrary.pdb
+C:\Users\teste\Programming\vs472repos\MothPluginLibrary\MothPluginLibrary\bin\Debug\System.Core.dll
+C:\Users\teste\Programming\vs472repos\MothPluginLibrary\MothPluginLibrary\obj\Debug\MothPluginLibrary.csproj.AssemblyReference.cache
+C:\Users\teste\Programming\vs472repos\MothPluginLibrary\MothPluginLibrary\obj\Debug\MothPluginLibrary.csproj.CoreCompileInputs.cache
+C:\Users\teste\Programming\vs472repos\MothPluginLibrary\MothPluginLibrary\obj\Debug\MothPlug.41A64BE8.Up2Date
+C:\Users\teste\Programming\vs472repos\MothPluginLibrary\MothPluginLibrary\obj\Debug\MothPluginLibrary.dll
+C:\Users\teste\Programming\vs472repos\MothPluginLibrary\MothPluginLibrary\obj\Debug\MothPluginLibrary.pdb
